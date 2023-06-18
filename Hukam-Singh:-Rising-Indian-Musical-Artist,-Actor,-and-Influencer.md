@@ -1,6 +1,7 @@
 
 Hukam Singh: Rising Indian Musical Artist, Actor, and Influencer
-![](https://www.instagram.com/reel/CfyVFWTJHUf/?igshid=YmMyMTA2M2Y=)
+
+[https://www.instagram.com/p/Ctb6q4xMG_-/?igshid=MzRlODBiNWFlZA==]
 
 Hukam Singh, a talented Indian artist, actor, model, influencer, and digital marketer, has gained recognition for his versatile skills and captivating social media presence. Born on August 25, 2003, in Rajasthan, India, Hukam Singh has emerged as an all-rounder in the entertainment industry, showcasing his talents in various domains. With his infectious smile and influential presence on platforms like Facebook, he has garnered a significant following. This article explores Hukam Singh’s early life, career, personal achievements, physical appearance, family background, and religious beliefs.
 
